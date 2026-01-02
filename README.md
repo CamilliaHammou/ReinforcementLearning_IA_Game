@@ -1,5 +1,12 @@
 # ReinforcementLearning_IA_Game
 
+## Auteurs
+
+- HAMMOU Camillia
+- DUDAS Denisa
+
+Projet académique - 5AL1, 2024-2025
+
 # Q-Learning Puissance 4
 
 Agent intelligent qui apprend à jouer à Puissance 4 via Q-Learning avec approximation d'états.
@@ -95,13 +102,6 @@ Preuve que l'agent a vraiment appris (pas du hasard) :
 
 Cela prouve scientifiquement que l'apprentissage est solide et reproductible.
 
-## Auteurs
-
-- HAMMOU Camillia
-- DUDAS Denisa
-
-Projet académique - 5AL1, 2024-2025
-
 
 ## Notes Techniques
 
@@ -109,8 +109,3 @@ Projet académique - 5AL1, 2024-2025
 - Arcade pour l'interface graphique
 - NumPy pour les calculs matriciels
 - Pickle pour sérialisation de la Q-table
-
-## Références
-
-- Watkins, C. J., & Dayan, P. (1992). Q-learning. Machine Learning.
-- Sutton, R. S., & Barto, A. G. (2018). Reinforcement Learning: An Introduction.
