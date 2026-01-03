@@ -19,7 +19,7 @@ def main():
     tracker.print_statistics()
     print("Génération des courbes d'apprentissage...")
     tracker.plot_learning_curves("learning_curves.png")
-    print("\n✓ Done!")
+    print("\nDone!")
     print("  Graphiques: learning_curves.png")
     print("  Données: learning_data.json\n")
 
