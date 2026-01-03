@@ -36,7 +36,7 @@ def main():
     print(f"Epsilon initial Agent1: {agent1.epsilon:.4f}\n")
     
     window = Connect4Window(agent1, agent2=agent2)
-    #window = Connect4Window(agent1, agent2=None)  # ← agent2=None pour aléatoire
+    #window = Connect4Window(agent1, agent2=None)
     window.setup()
     arcade.run()
 
