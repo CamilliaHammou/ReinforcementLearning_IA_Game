@@ -14,7 +14,7 @@ class Agent:
         self.alpha = alpha
         self.gamma = gamma
         self.qtable = {}
-        self.approximator = StateApproximator()  # ← AJOUTE : Approximateur d'états
+        self.approximator = StateApproximator()
         self.reset_stats()
     
     def reset_stats(self):
@@ -24,10 +24,6 @@ class Agent:
         self.draws = 0
     
     def approximate_state(self, state):
-        """
-        Approxime un état complexe avec ses features importantes
-        Réduit la dimensionnalité de l'espace d'états
-        """
         return self.approximator.approximate_state(state)
     
     def get_q_value(self, state, action):
@@ -51,17 +47,16 @@ class Agent:
         if not valid_actions:
             return choice(ACTIONS)
         
-        # MODIFICATION : Approximer l'état avant de l'utiliser
+        #ici on approxi me l'état avant de l'utiliser
         approx_state = self.approximate_state(state)
         
-        # N'utilise pas decay_epsilon ici - seulement après chaque partie
         if training and random() < self.epsilon:
             return choice(valid_actions)
         else:
             return self.get_best_action(approx_state, valid_actions)
     
     def update_qtable(self, state, action, reward, next_state, valid_next_actions):
-        # MODIFICATION : Approximer les états avant de les utiliser
+        #approxime les états avant de les utiliser
         state = self.approximate_state(state)
         next_state = self.approximate_state(next_state)
 
@@ -105,7 +100,6 @@ class Agent:
         print("="*60)
         print(f"Nombre d'états appris: {len(self.qtable)}")
         
-        # MODIFICATION : Afficher les statistiques d'approximation
         approx_stats = self.approximator.get_statistics()
         print(f"Approximation ratio: {approx_stats['approximation_ratio']}")
         
@@ -132,7 +126,6 @@ class Agent:
         print("="*60 + "\n")
     
     def print_current_state_qvalues(self, state):
-        # MODIFICATION : Approximer l'état avant de l'afficher
         approx_state = self.approximate_state(state)
         
         print("\n" + "="*60)

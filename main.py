@@ -16,7 +16,6 @@ def main():
     print("  L : Charger la Q-table")
     print("  P : Afficher résumé de la Q-table")
     print("  Q : Afficher Q-values de l'état actuel")
-    print("  D : Afficher Q-table détaillée (10 premiers états)")
     print("  G : Générer et afficher les courbes d'apprentissage")
     print("  A : Afficher les statistiques d'apprentissage")
     print("  J : Sauvegarder les données d'apprentissage (JSON)")
@@ -36,7 +35,6 @@ def main():
     print(f"Agent2: {len(agent2.qtable)} états")
     print(f"Epsilon initial Agent1: {agent1.epsilon:.4f}\n")
     
-    # CHANGE CETTE LIGNE :
     window = Connect4Window(agent1, agent2=agent2)
     #window = Connect4Window(agent1, agent2=None)  # ← agent2=None pour aléatoire
     window.setup()

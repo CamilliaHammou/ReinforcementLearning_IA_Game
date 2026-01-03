@@ -88,7 +88,7 @@ class LearningTracker:
         
         fig, ((ax1, ax2), (ax3, ax4)) = plt.subplots(2, 2, figsize=(14, 10))
         fig.suptitle('Courbes d\'Apprentissage - Puissance 4 Q-Learning', fontsize=16, fontweight='bold')
-        # Graphique 1: Taux de victoire
+        #victoire
         ax1.plot(games_nums, win_rates, label='Taux de victoire', color='green', linewidth=2)
         ax1.set_xlabel('Numéro de partie')
         ax1.set_ylabel('Taux de victoire (%)')
@@ -97,7 +97,7 @@ class LearningTracker:
         ax1.legend()
         ax1.set_ylim(0, 100)
         
-        # Graphique 2: Taux de défaite
+        #défaite
         ax2.plot(games_nums, loss_rates, label='Taux de défaite', color='red', linewidth=2)
         ax2.set_xlabel('Numéro de partie')
         ax2.set_ylabel('Taux de défaite (%)')
@@ -106,7 +106,7 @@ class LearningTracker:
         ax2.legend()
         ax2.set_ylim(0, 100)
         
-        # Graphique 3: Récompenses moyennes
+        #Récompenses moyennes
         ax3.plot(games_nums, rewards, label='Récompense moyenne', color='blue', linewidth=2)
         ax3.set_xlabel('Numéro de partie')
         ax3.set_ylabel('Récompense moyenne')
@@ -114,7 +114,7 @@ class LearningTracker:
         ax3.grid(True, alpha=0.3)
         ax3.legend()
         
-        # Graphique 4: Résultats cumulés (stacked)
+        #Résultats cumulés
         ax4.plot(games_nums, win_rates, label='Victoires', color='green', linewidth=2)
         ax4.plot(games_nums, loss_rates, label='Défaites', color='red', linewidth=2)
         ax4.plot(games_nums, draw_rates, label='Nuls', color='gray', linewidth=2)
