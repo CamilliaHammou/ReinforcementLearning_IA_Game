@@ -4,11 +4,9 @@ SPRITE_SIZE = 80
 MARGIN = 10
 SCREEN_TITLE = "Puissance 4"
 
-#on a reduit la taille de la grille pour diminuer l'espace d'Ã©tat
 ROWS = 6
 COLS = 7
 
-#constantes du jeu
 EMPTY = 0
 PLAYER1 = 1
 PLAYER2 = 2
