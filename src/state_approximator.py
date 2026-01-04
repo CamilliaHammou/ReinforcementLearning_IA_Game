@@ -61,9 +61,9 @@ class StateApproximator:
         return features
     
     def _count_threats(self, grid, player):
-        """
-        on compte le nombre de menaces (2+ pions d'affilée) une menace = une ligne de +2 pion qui pourraient devenir gagnante
-        """
+        
+        #on compte le nombre de menaces (2+ pions d'affilée) une menace = une ligne de +2 pion qui pourraient devenir gagnante
+        
         threats = 0
         
         #2d
