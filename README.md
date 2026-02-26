@@ -18,6 +18,9 @@ C'est un projet académique de 2024-2025 où on a développé un agent capable d
 Après plusieurs itérations (4 versions), on a trouvé une solution : **approximation d'états par feature extraction**. Résultat final : **89.1% de victoires** contre un adversaire apprenant la même stratégie.
 
 
+https://github.com/user-attachments/assets/8da0daa1-a4e9-4963-9b46-7ca57cc8eec9
+
+
 ## Installation
 
 ```bash
@@ -91,6 +94,8 @@ L'agent converge en 3 phases :
 - **0-300 parties** : Découverte rapide (30% → 80%)
 - **300-1000 parties** : Consolidation (70-90% oscillations)
 - **1000-4429 parties** : Convergence stable (80-90% plateau)
+  
+<img width="594" height="427" alt="Capture d&#39;écran 2026-02-26 214422" src="https://github.com/user-attachments/assets/653b1eb4-4c16-4425-befb-0e8da1942b4e" />
 
 ### Test en Mode Démonstration
 
